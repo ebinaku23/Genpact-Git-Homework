@@ -1,3 +1,4 @@
 Hello,
 
 This is my first Genpact project/homework.
+This will be used to test my knowledge of Git and Github.
